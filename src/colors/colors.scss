@@ -1,0 +1,248 @@
+// ─────────────────────────────────────────
+// ГРАДИЕНТЫ ПОВОДОВ
+// ─────────────────────────────────────────
+
+$gradient-justso: radial-gradient(
+    ellipse at 80% 10%,
+    #8A9A7A 0%,
+    #809070 22%,
+    #758565 26%,
+    #607050 54%,
+    #4D5D3D 80%,
+    #3A4A2A 100%
+);
+
+$gradient-сongratulate: radial-gradient(
+    ellipse at 80% 10%,
+    #6B2D2D 0%,
+    #602929 6%,
+    #542524 26%,
+    #421F1D 47%,
+    #361B18 67%,
+    #0E0E08 100%
+);
+
+$gradient-support: radial-gradient(
+    ellipse at 80% 10%,
+    #2A3A6A 0%,
+    #1A2445 16%,
+    #2C3965 40%,
+    #0E1429 66%,
+    #0C1125 84%,
+    #101737 100%
+);
+
+$gradient-love: radial-gradient(
+    ellipse at 80% 10%,
+    #8A1A3A 0%,
+    #540F24 26%,
+    #390A19 61%,
+    #250511 86%,
+    #1E040E 100%
+);
+$gradient-thanks: radial-gradient(
+    ellipse at 80% 10%,
+    #8A6020 0%,
+    #543910 46%,
+    #392608 76%,
+    #2C1C04 91%,
+    #1E1200 100%
+);
+
+$gradient-sorry: radial-gradient(
+    ellipse at 80% 10%,
+    #3A3A5A 0%,
+    #232337 6%,
+    #181826 26%,
+    #12121D 47%,
+    #0F0F18 67%,
+    #0C0C14 100%
+);
+
+$gradient-default: radial-gradient(
+    ellipse at 80% 10%,
+    #DED2C4 0%,
+    #C8BBB1 57%,
+    #C1B4AB 67%,
+    #BEB1A8 83%,
+    #BAADA5 100%
+);
+
+
+// ── OCCASIONS — фон шага 1 ──────────────
+// использование: background: radial-gradient(ellipse at 80% 10%, var(--occ-bg), var(--occ-mid), var(--occ-dark))
+
+// просто так
+$occ-justso-bg:     #4a6b3a;
+$occ-justso-mid:    #2a3d20;
+$occ-justso-dark:   #0e1a0c;
+$occ-justso-accent: #7b844b;
+
+// поздравление
+$occ-birthday-bg:     #7a2a1a;
+$occ-birthday-mid:    #4a1008;
+$occ-birthday-dark:   #1a0804;
+$occ-birthday-accent: #ae0114;
+
+// поддержка
+$occ-support-bg:     #2a3a6a;
+$occ-support-mid:    #151e30;
+$occ-support-dark:   #0a0e20;
+$occ-support-accent: #4a6fa5;
+
+// любовь
+$occ-love-bg:     #5a1a3a;
+$occ-love-mid:    #2e0e1e;
+$occ-love-dark:   #1a080e;
+$occ-love-accent: #c0185a;
+
+// благодарность
+$occ-thanks-bg:     #4a3a10;
+$occ-thanks-mid:    #2a2008;
+$occ-thanks-dark:   #181200;
+$occ-thanks-accent: #b08020;
+
+// извинение
+$occ-sorry-bg:     #3a3a5a;
+$occ-sorry-mid:    #22222e;
+$occ-sorry-dark:   #0c0c14;
+$occ-sorry-accent: #6a6a8a;
+
+
+// ── PAPER COLORS — цвета бумаги шага 2 ──
+
+// минимализм
+$paper-minimal-1: #ffffff;
+$paper-minimal-2: #f5f0e8;
+$paper-minimal-3: #e8e0d0;
+$paper-minimal-4: #f0e8f0;
+$paper-minimal-5: #e0e8f0;
+
+// крафт
+$paper-kraft-1: #d4a96a;
+$paper-kraft-2: #c49050;
+$paper-kraft-3: #e8c890;
+$paper-kraft-4: #b87840;
+$paper-kraft-5: #f0d8a8;
+
+// акварель
+$paper-aqua-1: #ffffff;
+$paper-aqua-2: #e8f0f8;
+$paper-aqua-3: #d0e8f0;
+$paper-aqua-4: #f0e8f8;
+$paper-aqua-5: #e8f8e8;
+
+// botanical
+$paper-botanical-1: #e8f0d8;
+$paper-botanical-2: #d8e8c0;
+$paper-botanical-3: #c8d8a8;
+$paper-botanical-4: #f0ead0;
+$paper-botanical-5: #e0d8c0;
+
+// dark romance
+$paper-dark-1: #1a1020;
+$paper-dark-2: #2a1830;
+$paper-dark-3: #0e0814;
+$paper-dark-4: #2a1020;
+$paper-dark-5: #241428;
+
+
+// ── ENVELOPE COLORS — конверт шага 4 ───
+
+$env-olive-body:  #7b844b;
+$env-olive-left:  #6b7540;
+$env-olive-right: #5e6835;
+$env-olive-flap:  #8a9455;
+
+$env-crimson-body:  #7a2a1a;
+$env-crimson-left:  #5a1208;
+$env-crimson-right: #4a0e06;
+$env-crimson-flap:  #9a3a28;
+
+$env-amber-body:  #4a3a10;
+$env-amber-left:  #3a2808;
+$env-amber-right: #2a1a04;
+$env-amber-flap:  #6a5020;
+
+$env-navy-body:  #2a3a5a;
+$env-navy-left:  #1a2440;
+$env-navy-right: #0e1828;
+$env-navy-flap:  #3a5080;
+
+$env-violet-body:  #3a2a3a;
+$env-violet-left:  #28182a;
+$env-violet-right: #180e1a;
+$env-violet-flap:  #4a3850;
+
+$env-kraft-body:  #5a3a20;
+$env-kraft-left:  #3a2010;
+$env-kraft-right: #280e04;
+$env-kraft-flap:  #7a5030;
+
+
+// ── SEAL COLORS — печати ────────────────
+
+$seal-red:    #ae0114;
+$seal-pink:   #c0185a;
+$seal-gold:   #b08020;
+$seal-green:  #6a8840;
+$seal-navy:   #2a3a6a;
+
+
+// ── UI TOKENS — интерфейс ───────────────
+
+$text-primary:   rgba(255, 255, 255, 0.90);
+$text-secondary: rgba(255, 255, 255, 0.70);
+$text-muted:     rgba(255, 255, 255, 0.35);
+$text-hint:      rgba(255, 255, 255, 0.20);
+
+$border-default: rgba(255, 255, 255, 0.12);
+$border-hover:   rgba(255, 255, 255, 0.25);
+$border-active:  rgba(255, 255, 255, 0.50);
+
+$surface-1:      rgba(255, 255, 255, 0.04);
+$surface-2:      rgba(255, 255, 255, 0.08);
+$surface-3:      rgba(255, 255, 255, 0.14);
+
+$btn-primary-bg:    rgba(255, 255, 255, 0.90);
+$btn-primary-text:  #111111;
+$btn-ghost-bg:      rgba(255, 255, 255, 0.08);
+$btn-ghost-border:  rgba(255, 255, 255, 0.20);
+
+
+// ── SHEET TOKENS — лист ─────────────────
+
+$sheet-line-light:  rgba(0, 0, 0, 0.07);
+$sheet-line-dark:   rgba(200, 160, 220, 0.12);
+$sheet-shadow:      0 4px 16px rgba(0, 0, 0, 0.20), 0 20px 60px rgba(0, 0, 0, 0.35);
+
+
+// ── CSS CUSTOM PROPERTIES ───────────────
+// подключи :root {} в global.scss и используй var(--occ-bg) в JS через style
+
+:root {
+    // occasions (меняются через JS)
+    --occ-bg:     #{$occ-justso-bg};
+    --occ-mid:    #{$occ-justso-mid};
+    --occ-dark:   #{$occ-justso-dark};
+    --occ-accent: #{$occ-justso-accent};
+
+    // ui
+    --text-primary:   #{$text-primary};
+    --text-secondary: #{$text-secondary};
+    --text-muted:     #{$text-muted};
+    --text-hint:      #{$text-hint};
+
+    --border:         #{$border-default};
+    --border-hover:   #{$border-hover};
+    --border-active:  #{$border-active};
+
+    --surface-1:      #{$surface-1};
+    --surface-2:      #{$surface-2};
+    --surface-3:      #{$surface-3};
+
+    --btn-bg:         #{$btn-primary-bg};
+    --btn-text:       #{$btn-primary-text};
+
+    --sheet-shadow:   #{$sheet-shadow};
+}

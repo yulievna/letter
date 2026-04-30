@@ -1,0 +1,17 @@
+.main {
+    width: 100vw;
+    height: 100vh;
+    transition: background-color .5s !important;
+
+    &__content {
+        display: flex;
+        gap: 120px;
+        padding: 120px;
+    }
+    &__steps{
+        display: flex;
+        flex-direction: column;
+        gap: 80px;
+        align-items: flex-start;
+    }
+}
